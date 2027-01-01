@@ -17,7 +17,7 @@ const footerLinks = {
     { href: 'mailto:hunaysubhashchennu@gmail.com', label: 'Email', external: false },
   ],
   resources: [
-    { href: 'https://github.com/Chennuhunaysubhash/hunaysubhash-portfolio/blob/main/public/Hunay_Subhash_Chennu_Java_Full_Stack_Developer_4%2B_Resume.pdf', label: 'Download Resume', external: true },
+    { href: 'https://chennuhunaysubhash.github.io/hunaysubhash-portfolio/Hunay_Subhash_Chennu_Java_Full_Stack_Developer_4+_Resume.pdf', label: 'Download Resume', external: true },
     { href: 'https://github.com/Chennuhunaysubhash', label: 'Open Source', external: true },
     { href: '#', label: 'Blog (Coming Soon)', external: false },
   ],
