@@ -5,7 +5,7 @@ const siteConfig = {
   title: 'Hunay Subhash Chennu | Senior Software Engineer',
   description: 'Senior Software Engineer with 4+ years of experience building scalable systems, microservices, and cloud-native applications. Expert in Java, Spring Boot, React, Kubernetes, and AWS.',
   url: 'https://Chennuhunaysubhash.github.io/my-portfolio1/',
-  ogImage: '/og-image.png',
+  ogImage: 'https://chennuhunaysubhash.github.io/hunaysubhash-portfolio/og-image.png',
   twitterHandle: '@hunaysubhash',
   keywords: [
     'Senior Software Engineer',
