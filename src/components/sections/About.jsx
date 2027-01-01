@@ -5,9 +5,7 @@ import profileImage from '../../assets/images/myself.jpg';
 
 export function About() {
   const allSkills = skills.flatMap(c => c.items);
-  const topSkills = allSkills
-    .sort((a, b) => b.proficiency - a.proficiency)
-    .slice(0, 12);
+  const topSkills = allSkills.slice(0, 12);
 
   const stats = [
     { value: '4+', label: 'Years Experience' },
@@ -85,9 +83,9 @@ export function About() {
             <h3 className="subsection-title">Tech Stack</h3>
             <div className="tech-cloud">
               {topSkills.map((skill) => (
-                <Tooltip key={skill.name} content={`${skill.name} • ${skill.proficiency}% proficiency • ${skill.years} years`} position="top">
+                <Tooltip key={skill} content={skill} position="top">
                   <Badge variant="primary" className="tech-badge">
-                    {skill.name}
+                    {skill}
                   </Badge>
                 </Tooltip>
               ))}
