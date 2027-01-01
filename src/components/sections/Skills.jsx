@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useMemo } from 'react';
 import { ScrollReveal } from '../ui';
 import { Card } from '../ui';
 import { skills } from '../../data/skills';
@@ -54,21 +54,7 @@ import {
 } from 'react-icons/si';
 
 export function Skills() {
-  const [activeCategory, setActiveCategory] = useState(skills[0]?.category ?? '');
-  const [isTransitioning, setIsTransitioning] = useState(false);
-  const activeDisplayCategory = useMemo(
-    () => skills.find(category => category.category === activeCategory),
-    [activeCategory]
-  );
-  const activeSkills = activeDisplayCategory?.items ?? [];
-  const activeCategoryId = getCategoryId(activeCategory);
-
-  const handleCategoryChange = (category) => {
-    if (category === activeCategory || isTransitioning) return;
-    setIsTransitioning(true);
-    setActiveCategory(category);
-    setTimeout(() => setIsTransitioning(false), 300);
-  };
+  const allSkills = useMemo(() => skills.flatMap(category => category.items), []);
 
   return (
     <section id="skills" className="section section--lg" aria-labelledby="skills-title">
@@ -76,57 +62,14 @@ export function Skills() {
         <ScrollReveal variant="up">
           <header className="section-header">
             <h2 id="skills-title" className="section-title">Skills & Expertise</h2>
-            <p className="section-subtitle">Technologies, practices, and tools across my work and projects</p>
           </header>
         </ScrollReveal>
 
         <ScrollReveal variant="up" delay={100}>
-          <div className="skills-tabs" role="tablist" aria-label="Skill categories">
-            {skills.map(category => {
-              const categoryId = getCategoryId(category.category);
-              return (
-                <button
-                  key={category.category}
-                  role="tab"
-                  aria-selected={activeCategory === category.category}
-                  aria-controls={`skill-panel-${categoryId}`}
-                  id={`tab-${categoryId}`}
-                  className={`skill-tab ${activeCategory === category.category ? 'active' : ''} ${isTransitioning ? 'transitioning' : ''}`}
-                  onClick={() => handleCategoryChange(category.category)}
-                  disabled={isTransitioning}
-                >
-                  <span className="tab-icon" aria-hidden="true">{category.icon}</span>
-                  <span className="tab-label">{category.category}</span>
-                </button>
-              );
-            })}
-          </div>
-        </ScrollReveal>
-
-        <ScrollReveal variant="up" delay={200}>
-          <div
-            className="skills-panel-wrapper"
-            role="tabpanel"
-            id={`skill-panel-${activeCategoryId}`}
-            aria-labelledby={`tab-${activeCategoryId}`}
-          >
-            <div className={`skills-panel ${isTransitioning ? 'transitioning' : ''}`}>
-              <header className="skill-category-header">
-                <span className="category-icon" aria-hidden="true">{activeDisplayCategory?.icon}</span>
-                <h3 className="skill-category-title">{activeDisplayCategory?.category}</h3>
-              </header>
-              <div className="skill-grid">
-                {activeSkills.map((skill, index) => (
-                  <SkillCard key={skill} skill={skill} index={index} />
-                ))}
-              </div>
-              {activeSkills.length === 0 && (
-                <div className="no-skills">
-                  <span aria-hidden="true">🚧</span>
-                  <p>No skills added for this category yet.</p>
-                </div>
-              )}
-            </div>
+          <div className="skill-grid">
+            {allSkills.map((skill, index) => (
+              <SkillCard key={skill} skill={skill} index={index} />
+            ))}
           </div>
         </ScrollReveal>
       </div>
@@ -149,10 +92,6 @@ function SkillCard({ skill, index }) {
       </div>
     </Card>
   );
-}
-
-function getCategoryId(category) {
-  return category.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
 function getSkillIcon(name) {
