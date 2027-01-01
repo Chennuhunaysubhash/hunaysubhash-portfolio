@@ -2,7 +2,7 @@ export const projects = [
   {
     id: "intellichat",
     title: "IntelliChat – AI-Powered Conversational Chat Application",
-    image: "/projects/intellchat.png",
+    image: "/assets/images/intellchat.png",
     shortDescription:
       "A full-stack AI chat application featuring real-time streaming, persistent conversations, intelligent tool calling and multi-layer content safety using Spring AI and NVIDIA NIM.",
     fullDescription:
@@ -43,7 +43,7 @@ export const projects = [
     links: {
       github: "https://github.com/Chennuhunaysubhash/Intelli-Chat-AI",
       liveDemo: "",
-      pdf: "/projects/Intelli-Chat-Project-Showcase.pdf",
+      pdf: "/assets/images/Intelli-Chat-Project-Showcase.pdf",
       readme: "https://github.com/Chennuhunaysubhash/Intelli-Chat-AI/blob/main/README.md",
       demoVideo: "https://github.com/Chennuhunaysubhash/Intelli-Chat-AI/blob/main/README.md"
     },
@@ -76,7 +76,7 @@ export const projects = [
   {
     id: "fintrack",
     title: "FinTrack – Personal Finance & Budget Management System",
-    image: "/projects/data/fintrack.png",
+    image: "/assets/images/data/fintrack.png",
     shortDescription:
       "A full-stack personal finance management application for tracking income and expenses, managing budgets, automating recurring payments, monitoring trends, converting currencies, and generating financial reports.",
     fullDescription:
@@ -150,7 +150,7 @@ export const projects = [
   {
     id: "rentify",
     title: "Rentify – Car Rental Management System",
-    image: "/projects/data/Rentify.jpg",
+    image: "/assets/images/data/Rentify.jpg",
     shortDescription:
       "A full-stack car rental platform connecting owners and renters, with vehicle listings, booking requests, wishlists, and role-based access control.",
     fullDescription:
@@ -287,7 +287,7 @@ export const projects = [
   {
     id: "personal-portfolio",
     title: "Personal Portfolio – Modern & Responsive Web Application",
-    image: "/projects/data/portfolio.png",
+    image: "/assets/images/data/portfolio.png",
     shortDescription:
       "A modern, responsive single-page developer portfolio built with React.js and Vite to showcase professional experience, technical skills, projects, and contact information.",
     fullDescription:
@@ -348,7 +348,7 @@ export const projects = [
   {
     id: "digital-resume",
     title: "Digital Resume – React-Based Online Resume",
-    image: "/projects/data/DigitalResume.png",
+    image: "/assets/images/data/DigitalResume.png",
     shortDescription:
       "A responsive, single-page digital resume built with React 18 and Vite to present professional experience, skills, education, certifications, and project contributions.",
     fullDescription:
@@ -530,7 +530,7 @@ export const projects = [
   {
     id: "soc-risk-monitoring",
     title: "A User-Centric Machine Learning Framework for Cyber Security Operations Center",
-    image: "/projects/data/user-centric.png",
+    image: "/assets/images/data/user-centric.png",
     shortDescription:
       "A Python and Django cybersecurity monitoring application for analyzing financial transaction activity, highlighting potentially high-risk users, and supporting SOC administrator investigations.",
     fullDescription:
