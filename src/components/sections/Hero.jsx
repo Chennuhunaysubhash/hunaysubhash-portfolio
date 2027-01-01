@@ -209,7 +209,7 @@ export function Hero() {
             <Button variant="outline" size="lg" onClick={() => scrollToSection('contact')}>
               Get In Touch
             </Button>
-            <Button variant="ghost" size="lg" onClick={() => window.open('/Hunay_Subhash_Chennu_Java_Full_Stack_Developer_4+_Resume.pdf', '_blank')}>
+            <Button variant="ghost" size="lg" onClick={() => window.open('https://github.com/Chennuhunaysubhash/hunaysubhash-portfolio/blob/main/public/Hunay_Subhash_Chennu_Java_Full_Stack_Developer_4%2B_Resume.pdf', '_blank')}>
               <Icon aria-label="download">⬇</Icon>
               Resume
             </Button>
