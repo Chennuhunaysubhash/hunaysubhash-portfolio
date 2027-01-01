@@ -16,7 +16,7 @@ export function About() {
 
   const journey = [
     { year: '2016–2020', title: 'B.Tech – Computer Science and Engineering', company: 'DNR College of Engineering and Technology', desc: 'CGPA 8.13. Built a strong foundation in programming, databases, and computer science. Explored Java, Python, SQL, and web development.' },
-    { year: 'Dec 2021 – Aug 2024', title: 'Associate Engineer', company: 'Virtusa', desc: 'Citi banking applications · Java 8 · Spring Boot · Microservices. Contributed to enterprise banking application development and modernization.' },
+    { year: 'Dec 2021 – Aug 2024', title: 'Associate Software Engineer', company: 'Virtusa', desc: 'Citi banking applications · Java 8 · Spring Boot · Microservices. Contributed to enterprise banking application development and modernization.' },
     { year: 'Jun 2025 – Dec 2026', title: 'Developer', company: 'Genpact', desc: 'Goldman Sachs project · Java 11/17/21 · Spring Boot · Enterprise application development. Working on digital banking and securities-backed lending platform.' },
     { year: 'Jan 2027 – Present', title: 'Senior Engineer, Application Development', company: 'Genpact', desc: 'Promotion. Continuing enterprise application development, modernization, and backend engineering.' },
   ];
